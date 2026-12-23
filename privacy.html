@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DataAgent Privacy Policy</title>
+<style>
+  :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #6e6e73; --line: #e5e5ea; --accent: #0a66d8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161618; --fg: #f2f2f7; --muted: #a1a1a6; --line: #2c2c2e; --accent: #5aa2ff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  nav { font-size: 14px; margin-bottom: 32px; }
+  nav a + a { margin-left: 16px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; }
+  .muted { color: var(--muted); }
+  .summary { border: 1px solid var(--line); border-radius: 10px; padding: 16px 20px; margin: 24px 0; }
+  ul { padding-left: 20px; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="./">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+  <h1>Privacy Policy</h1>
+  <p class="muted">DataAgent for macOS · Effective December 23, 2026</p>
+
+  <div class="summary">
+    <strong>In short:</strong> DataAgent does not collect any data. There is no account, no analytics, no
+    advertising and no tracking, and the developer runs no servers that the app talks to.
+  </div>
+
+  <h2>What stays on your Mac</h2>
+  <p>
+    Your data sources, saved queries, query history and settings are stored only on your Mac, inside the
+    app's own container. Passwords, SSH passphrases and API keys are stored in the macOS Keychain.
+  </p>
+
+  <h2>Your databases</h2>
+  <p>
+    DataAgent connects directly from your Mac to the databases you add, optionally through an SSH tunnel
+    you configure. Queries and results travel only between your Mac and those servers. The developer never
+    sees them.
+  </p>
+
+  <h2>AI assistant (optional)</h2>
+  <p>
+    The AI assistant is off until you add your own API key or sign in with your own Anthropic account. When
+    you ask it something, DataAgent sends the request directly to the provider you chose, Anthropic or
+    OpenAI, using your account. A request contains:
+  </p>
+  <ul>
+    <li>your question;</li>
+    <li>the query you ask about, and its error message or query plan when you ask about those;</li>
+    <li>the names and types of tables and columns in the current data source.</li>
+  </ul>
+  <p>
+    It never includes rows from your result grids. The developer does not receive these requests. The
+    provider handles them under its own terms:
+    <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>,
+    <a href="https://openai.com/policies/privacy-policy/">OpenAI Privacy Policy</a>.
+  </p>
+
+  <h2>Purchases</h2>
+  <p>
+    The free trial and the purchase are handled by Apple through the App Store. The developer does not
+    receive your name, Apple ID or payment details. See the
+    <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.
+  </p>
+
+  <h2>Children</h2>
+  <p>DataAgent is a developer tool and is not directed at children.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: <a href="mailto:minhvb2310@gmail.com">minhvb2310@gmail.com</a></p>
+
+  <footer>© 2026 Minh Vu Binh</footer>
+</main>
+</body>
+</html>
